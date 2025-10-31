@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App (Dummy)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1 class="app-title">🌤 Dummy Weather App</h1>
+
+    <!-- Search Bar -->
+    <form id="search-form" class="search-bar" onsubmit="return false;">
+      <input
+        type="text"
+        id="location-input"
+        placeholder="Enter city name (e.g. Delhi, Mumbai, Guwahati)"
+        autocomplete="off"
+      />
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <!-- Weather Card -->
+    <div class="weather-card">
+      <div class="location" id="location-name">📍 Delhi</div>
+      <div class="weather">
+        <img
+          src="https://openweathermap.org/img/wn/01d@2x.png"
+          alt="Weather Icon"
+          class="weather-icon"
+        />
+        <div class="temp" id="temp">33°C</div>
+        <div class="description" id="weather-desc">Sunny</div>
+      </div>
+      <div class="details">
+        <div>🌡 Feels Like: <span id="feels-like">35°C</span></div>
+        <div>💧 Humidity: <span id="humidity">45%</span></div>
+        <div>💨 Wind: <span id="wind">11 km/h</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
